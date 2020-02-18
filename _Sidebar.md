@@ -1,7 +1,7 @@
 # [Home](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki)
 ## System Architecture
 ### Server Side
-* [abstruct](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/SystemArchitecture)
+* [abstruct](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/abstruct)
 * Tracker
 * Detector
 * DetectionData
