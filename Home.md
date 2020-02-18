@@ -1,1 +1,36 @@
-Welcome to the TrackingSystem wiki!
+# 概要
+
+この Wiki では TrackingSystem のシステム構成や開発におけるコンテキストとかそういうのを解説します。
+システムの開発目的や概要などは筆者(牧田)の修論を参照してください。
+
+# 目次
+
+## System Architecture
+
+サーバーサイドとクライアントサイドのシステムアーキテクチャやシステムにおける機能について解説します。
+
+### Server Side
+
+- [Abstract](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Server-Side-Abstract)
+- [Tracker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker)
+- [Detector](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Detector)
+- [DetectionData](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData)
+- [Map and Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map-And-Meta)
+- [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule)
+- [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert)
+- [DBmigrations](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DBmigrations)
+
+### Client Side
+
+- [Abstract](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Client-Side-Abstract)
+- [Whereabouts](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Whereabouts)
+- [Graph](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Graph)
+- [Setting](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Setting)
+
+## Development
+
+開発を行う上で必要となる運用周りの技術タームについて解説します。
+
+- [Docker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Docker)
+- [Coding Support Tools](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Coding-Support-Tools)
+- [Operation](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Operation)
