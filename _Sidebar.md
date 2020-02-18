@@ -1,1 +1,1 @@
-# [Home](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki)
+## [Home](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki)
