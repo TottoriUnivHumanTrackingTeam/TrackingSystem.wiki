@@ -1,26 +1,24 @@
 # [Home](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki)
 ## System Architecture
 ### Server Side
-* [abstruct](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/abstruct)
-* Tracker
-* Detector
-* DetectionData
-* Map
-* Meta
-* Schedule
-* Alart
-* DBmigrations
-* webapp
+* [Abstract](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Server-Side-Abstract)
+* [Tracker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker)
+* [Detector](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Detector)
+* [DetectionData](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData)
+* [Map and Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map-And-Meta)
+* [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule)
+* [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert)
+* [DBmigrations](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DBmigrations)
 
 ### Client Side
-* abstruct
-* Graph
-* Setting
-* Whereabouts
+* [Abstract](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Client-Side-Abstract)
+* [Whereabouts](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Whereabouts)
+* [Graph](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Graph)
+* [Setting](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Setting)
 
 ## Development
-* Docker
-* Coding Support Tools
-* Operation
+* [Docker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Docker)
+* [Coding Support Tools](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Coding-Support-Tools)
+* [Operation](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Operation)
 
 
