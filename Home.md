@@ -1,5 +1,3 @@
-# 概要
-
 この Wiki では TrackingSystem のシステム構成や開発におけるコンテキストとかそういうのを解説します。
 システムの開発目的や概要などは筆者(牧田)の修論を参照してください。
 
@@ -7,7 +5,7 @@
 
 ## System Architecture
 
-サーバーサイドとクライアントサイドのシステムアーキテクチャやシステムにおける機能について解説します。
+サーバーサイドとクライアントサイドのシステムアーキテクチャや各サブシステムのシステムにおける位置づけについて解説します。
 
 ### Server Side
 
@@ -16,6 +14,7 @@
 - [Detector](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Detector)
 - [DetectionData](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData)
 - [Map and Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map-And-Meta)
+- [Service](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Service)
 - [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule)
 - [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert)
 - [DBmigrations](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DBmigrations)
