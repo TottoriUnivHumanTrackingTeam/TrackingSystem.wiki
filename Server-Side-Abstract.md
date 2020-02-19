@@ -1,4 +1,4 @@
-サーバーサイドは DDD(Domain Driven Design) に基づいてシステムを構成しています。  
+サーバーサイドは DDD(Domain Driven Design) に基づいてシステムを構成しています。
 サーバーサイドが行うのは DB との連携、位置推定、そして [クライアント](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Client-Side-Abstract) と [RESTful API](https://www.setouchino.cloud/blogs/81) の提供です。  
 DDD に関しては Wiki 内では細かく説明しませんが、理解しておくとこのシステムのアーキテクチャを理解しやすいです。DDD については以下の記事や書籍を参考にしてください。
 
