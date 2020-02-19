@@ -27,6 +27,7 @@ DDD のタームで表現するならば、
 - [DetectionData](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData) ... 受信機の検知したビーコンのデータ
 - [Map](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map) and [Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Meta) ... システムの検知範囲の地図
 - [Location](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location) ... 推定した所在履歴
+- [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule) ... 入所者のスケジュール
 
 ### 機能サブシステム群
 
@@ -34,7 +35,6 @@ DDD のタームで表現するならば、
 各サブシステムが実現する機能は以下のとおりです。
 
 - [Service](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Service) ... 位置推定
-- [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule) ... スケジュール管理
 - [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert) ... 侵入や無断外出アラート
 - [DBmigrations](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DBmigrations) ... DB の初期化
 

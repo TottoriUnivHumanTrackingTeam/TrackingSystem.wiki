@@ -13,11 +13,11 @@
 - [Map](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map)
 - [Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Meta)
 - [Location](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location)
+- [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule)
 
 #### Functional Sub System Group
 
 - [Service](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Service)
-- [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule)
 - [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert)
 - [DBmigrations](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DBmigrations)
 
