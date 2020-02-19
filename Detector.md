@@ -13,7 +13,7 @@ Detector の構造は以下の変数で構成されています。
 
 - detectorNumber ... 受信機の番号
 - detectorGrid ... 受信機の地図上の座標
-- detectorMap ... 受信機の設置場所の [MapID](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map-And-Meta)
+- detectorMap ... 受信機の設置場所の [MapID](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map)
 - detectorActiveLastTime ... 受信機の動作確認の最終時刻
 - IPAddress ... 受信機の IP アドレス
 - SSID ... 受信機の接続されているルーターの名称

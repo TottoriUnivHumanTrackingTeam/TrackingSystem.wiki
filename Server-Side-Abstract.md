@@ -25,7 +25,7 @@ DDD のタームで表現するならば、
 - [Tracker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker) ... 追跡対象者、つまり入所者の個人情報
 - [Detector](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Detector) ... 受信機の位置や識別番号
 - [DetectionData](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData) ... 受信機の検知したビーコンのデータ
-- [Map and Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map-And-Meta) ... システムの検知範囲の地図
+- [Map](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map) and [Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Meta) ... システムの検知範囲の地図
 - [Location](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location) ... 推定した所在履歴
 
 ### 機能サブシステム群
