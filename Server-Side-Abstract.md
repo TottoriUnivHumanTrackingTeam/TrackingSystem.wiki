@@ -1,4 +1,5 @@
-サーバーサイド  は DDD(Domain Driven Design)に基づいてシステムを構成しています。
+サーバーサイドは DDD(Domain Driven Design) に基づいてシステムを構成しています。  
+サーバーサイドが行うのは DB との連携、位置推定、そして [クライアント](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Client-Side-Abstract) と [RESTful API](https://www.setouchino.cloud/blogs/81) の提供です。  
 DDD に関しては Wiki 内では細かく説明しませんが、理解しておくとこのシステムのアーキテクチャを理解しやすいです。DDD については以下の記事や書籍を参考にしてください。
 
 - [新卒にも伝わるドメイン駆動設計のアーキテクチャ説明[DDD]](https://little-hands.hatenablog.com/entry/2018/12/10/ddd-architecture)
@@ -21,20 +22,21 @@ DDD のタームで表現するならば、
 
 という対応付けになります。各サブシステムが表現するものは以下のとおりです。
 
-- Tracker ... 追跡対象者、つまり入所者の個人情報
-- Detector ... 受信機の位置や識別番号
-- DetectionData ... 受信機の検知したビーコンのデータ
-- Map and Meta ... システムの検知範囲の地図
+- [Tracker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker) ... 追跡対象者、つまり入所者の個人情報
+- [Detector](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Detector) ... 受信機の位置や識別番号
+- [DetectionData](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData) ... 受信機の検知したビーコンのデータ
+- [Map and Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map-And-Meta) ... システムの検知範囲の地図
+- [Location](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location) ... 推定した所在履歴
 
 ### 機能サブシステム群
 
 機能サブシステム群はデータサブシステム群が表現するデータ構造を利用して位置推定などのシステムの各機能を実行するサブシステム群です。DDD のタームで表現すれば Service に該当します。  
 各サブシステムが実現する機能は以下のとおりです。
 
-- Service ... 位置推定
-- Schadule ... スケジュール管理
-- Alart ... 侵入や無断外出アラート
-- DBmigrations ... DB の初期化
+- [Service](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Service) ... 位置推定
+- [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule) ... スケジュール管理
+- [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert) ... 侵入や無断外出アラート
+- [DBmigrations](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DBmigrations) ... DB の初期化
 
 ## サーバーサイドに利用しているライブラリ
 

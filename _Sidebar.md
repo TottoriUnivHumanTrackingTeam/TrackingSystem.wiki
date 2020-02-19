@@ -9,6 +9,7 @@
 - [Detector](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Detector)
 - [DetectionData](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData)
 - [Map and Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map-And-Meta)
+- [Location](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location)
 - [Service](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Service)
 - [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule)
 - [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert)
