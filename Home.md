@@ -9,6 +9,8 @@
 
 ### Server Side
 
+#### Data Sub System Group
+
 - [Abstract](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Server-Side-Abstract)
 - [Tracker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker)
 - [Detector](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Detector)
@@ -16,8 +18,11 @@
 - [Map](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Map)
 - [Meta](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Meta)
 - [Location](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location)
-- [Service](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Service)
 - [Schedule](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Schedule)
+
+#### Functional Sub System Group
+
+- [Service](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Service)
 - [Alert](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Alert)
 - [DBmigrations](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DBmigrations)
 
