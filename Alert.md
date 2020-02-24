@@ -57,7 +57,7 @@ const scheduleResult = await Schedule.check(tracker);
 
 # KeepOut.js
 
-立入禁止区域に Tracker が侵入した場合に反応するアラートクラスです。
+立入禁止区域に Tracker が侵入した場合に反応するアラートクラスです。  
 _ここ佃くんが書いて_
 
 # Lost.js
@@ -66,4 +66,5 @@ Tracker を見失った(一定時間以上位置情報が更新されなかっ�
 
 # Schedule.js
 
-Tracker が予定されている行動を取らなかった場合に反応するアラートクラスです。_ここ佃くんが書いて_
+Tracker が予定されている行動を取らなかった場合に反応するアラートクラスです。  
+_ここ佃くんが書いて_
