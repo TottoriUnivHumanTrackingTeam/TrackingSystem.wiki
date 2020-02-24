@@ -26,7 +26,7 @@ interface Checker {
 
 ### 1. 全 Tracker の情報を取得
 
-[TrackerRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker) の `getAllTracker` により全 Tracker の情報と最新の位置推定結果を取得します。  
+[TrackerRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker#trackerrepositoryjs) の [`getAllTracker`](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker#getalltracker) により全 Tracker の情報と最新の位置推定結果を取得します。  
 この後の処理は各 Tracker 毎に繰り返して行います。
 
 ### 2. アラートの確認
@@ -43,7 +43,7 @@ const scheduleResult = await Schedule.check(tracker);
 ### 3. メール通知の発信
 
 いずれかのアラート条件を満たしていた場合、メールの本文を各アラートの返り値を組み合わせて作成し、`sendMail` メソッドにより登録されているメールアドレスへ通知します。
-メールによる通知処理とともに、[TrackerRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker) の `updateTracker` により Tracker のアラートステータスを更新します。
+メールによる通知処理とともに、[TrackerRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker#trackerrepositoryjs) の [`updateTracker`](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker#updatetracker) により Tracker のアラートステータスを更新します。
 
 ## `sendMail` メソッド
 

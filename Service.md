@@ -22,12 +22,12 @@ Service には位置推定を行うサブシステムが定義されています
 
 ### 1. 全 Tracker の情報を取得
 
-[TrackerRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker) の `getAllTracker` により全ての Tracker の一覧を取得します。  
+[TrackerRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker#trackerrepositoryjs) の [`getAllTracker`](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Tracker#getalltracker) により全ての Tracker の一覧を取得します。  
 このあとの処理は各 Tracker 毎に繰り返し実施します。
 
 ### 2. detectionData を取得
 
-[DetectionDataRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData)の `getDetectionData` に引数として Tracker の `beaconID` と DetectionData を取得する期間(`calcTimeQuery`)を渡し、指定条件をみたす DetectionData を取得します。
+[DetectionDataRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData#detectiondatarepositoryjs)の [`getDetectionData`](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/DetectionData#getdetectiondata) に引数として Tracker の `beaconID` と DetectionData を取得する期間(`calcTimeQuery`)を渡し、指定条件をみたす DetectionData を取得します。
 
 `calcTimeQuery` は以下に示すオブジェクトにより定義されています。
 
@@ -66,7 +66,7 @@ let fixedDetectionData = {
 ### 4. 位置推定と DB への登録
 
 `fixedDetectionDatas`が完成したら、`beaconID` とともに `positionCalc` メソッドに渡します。
-`positionCalc` メソッドから計算結果が返ってきたら [LocationRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location)の `addLocation` メソッドにより DB に計算結果を登録します。
+`positionCalc` メソッドから計算結果が返ってきたら [LocationRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location#locationrepositoryjs)の [`addLocation`](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location#addlocation) メソッドにより DB に計算結果を登録します。
 
 ## `positionCalc` の処理の流れ
 
@@ -95,7 +95,7 @@ let beaconAxis = {
 
 ### 3. 1 つ前の推定結果と平均
 
-[LocationRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location) の `getLocationByTime` を利用し 1 つ前の計算結果を取得します。
+[LocationRepository](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location#locationrepositoryjs) の [`getLocationByTime`](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Location#getlocationbytime) を利用し 1 つ前の計算結果を取得します。
 取得できた場合に計算結果と 1 つ前の計算結果を平均します。単純平均ではなく指数平滑法的に加重平均を行っています。  
 現在は `(1つ前の推定結果 * 1.6 + 今回の推定結果 * 0.4) / 2` で計算していますが、この数値は何十回もの実験により経験的に定められた数値です。
 
