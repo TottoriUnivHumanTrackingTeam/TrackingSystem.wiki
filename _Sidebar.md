@@ -24,9 +24,6 @@
 ### Client Side
 
 - [Abstract](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Client-Side-Abstract)
-- [Whereabouts](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Whereabouts)
-- [Graph](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Graph)
-- [Setting](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Setting)
 
 ## Development
 
