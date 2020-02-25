@@ -27,6 +27,5 @@
 
 ## Development
 
-- [Docker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Docker)
-- [Coding Support Tools](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Coding-Support-Tools)
 - [Operation](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Operation)
+- [Coding Support Tools](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Coding-Support-Tools)

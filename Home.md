@@ -33,8 +33,7 @@
 
 ## Development
 
-開発を行う上で必要となる運用周りの技術タームについて解説します。
+開発を行う上で必要となる運用周りについて解説します。
 
-- [Docker](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Docker)
-- [Coding Support Tools](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Coding-Support-Tools)
 - [Operation](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Operation)
+- [Coding Support Tools](https://github.com/TottoriUnivHumanTrackingTeam/TrackingSystem/wiki/Coding-Support-Tools)
