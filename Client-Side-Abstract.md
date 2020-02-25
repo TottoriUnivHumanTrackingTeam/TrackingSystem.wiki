@@ -1,6 +1,7 @@
 クライアントは `webapp` ディレクトリ内で作成しています。
 UI の作成には [React](https://ja.reactjs.org/)、装飾には [Material-UI](https://material-ui.com/) を使用しています。それぞれの使い方とかチュートリアルはインターネットにたくさん転がっています。  
-扱いやすさはもちろん、そういったドキュメントの豊富さもこれらのフレームワークの採用理由です。
+扱いやすさはもちろん、そういったドキュメントの豊富さもこれらのフレームワークの採用理由です。  
+また、CSS の代わりに[SCSS](https://dev.classmethod.jp/slide/scss-tutorial/)を使っています。
 
 # Client の構成
 
