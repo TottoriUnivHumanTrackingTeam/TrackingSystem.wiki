@@ -1,5 +1,5 @@
-この Wiki では TrackingSystem のシステム構成や開発におけるコンテキストなどを解説します。
-本システムは javaScript により作成されています。利用している javaScript のバージョンは [ES2015(EcmaScript2015)](http://www.ecma-international.org/ecma-262/6.0/index.html) です。
+この Wiki では TrackingSystem のシステム構成や開発におけるコンテキストなどを解説します。  
+本システムは javaScript により作成されています。利用している javaScript のバージョンは [ES2015(EcmaScript2015)](http://www.ecma-international.org/ecma-262/6.0/index.html) です。  
 システムの開発目的や概要などは筆者(牧田)の修論を参照してください。
 
 # 目次
