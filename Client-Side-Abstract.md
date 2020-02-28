@@ -15,7 +15,7 @@ UI の作成には [React](https://ja.reactjs.org/)、装飾には [Material-UI]
 - RealTime ... リアルタイムに入所者の情報を表示する UI
 - Playback ... 履歴機能を追加し、過去の入所者の情報を表示する UI
 - ListUpTrackerByMap ... 時間帯とマップを指定することでその時間帯にそのマップにいた入所者をリストアップする UI
-- ConpareScadule ... _佃くん書いといて_
+- CompareSchedule ... 入所者の過去の位置情報とスケジュール上の位置を比較する UI
 
 ## Graph
 
