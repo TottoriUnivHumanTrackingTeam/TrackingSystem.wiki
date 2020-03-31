@@ -58,4 +58,4 @@ Express は Node.js 用の Web フレームワークです。
 
 ### [Mongo-Express](https://github.com/mongo-express/mongo-express)
 
-mongoDB の管理画面を Express 上に構築するアプリケーションです。システムが利用すている mongoDB の管理用に導入しています。
+mongoDB の管理画面を Express 上に構築するアプリケーションです。システムが利用している mongoDB の管理用に導入しています。
