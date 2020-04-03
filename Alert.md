@@ -69,7 +69,7 @@ mapのときはそのmapのMapNameとユーザのTrackerID、Metaの中のMapを
       "meta": "学生居室(大)",
       "IDList": ["118374e91a-ec4f-4090-a7f7-dff43a40cc54"]
     },
-　　{
+    {
       "name": "3810",
       "IDList": ["1h89g3t54h-gj5k-8237-h3b3-asgb43hfdh5x"]
     },
