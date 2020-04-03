@@ -60,7 +60,7 @@ const scheduleResult = await Schedule.check(tracker);
 立入禁止区域に Tracker が侵入した場合に反応するアラートクラスです。
 
 以下のように`KeepOutMapList.json`に、立ち入り禁止設定したい区域がmetaのときはMetaNameと立ち入り禁止にするユーザのTrackerID,
-mapのときはそのmapのMapNameとユーザのTrackerID、Metaの中のMapを立ち入り禁止区域に設定したいときはMetaName,MapName,TrackerIDを記述して設定します。
+mapのときはMapNameとユーザのTrackerID、Metaの中のMapを立ち入り禁止区域に設定したいときはMetaName,MapName,TrackerIDを記述して設定します。
 
 ```KeepOutMapList.json
 {
@@ -84,11 +84,15 @@ mapのときはそのmapのMapNameとユーザのTrackerID、Metaの中のMapを
 
 処理の流れは以下のとおりです。
 
+
 1.`KeepOutMapList.json`の`map`配列のもつオブジェクトをfor文で1つずつ見ていく。オブジェクトが「metaとtrackerIDのみをもつとき」、「mapとtrackerIDのみをもつとき」、「metaとmapとtrackerIDをもつとき」の3つで場合分けをする。
+
 
 2-1.「metaとtrackerIDのみをもつとき」は受け取ったtrackerの位置情報が立ち入り禁止区域に設定したmetaと一致し、かつそのtrackerのtrackerIDがオブジェクトのもつtrackerIDと一致したときに`tracker.alert.keepOut`を`true`にする。条件に一致しなかった場合は`tracker.alert.keepOut`を`false`にする。
 
+
 2-2.「mapとtrackerIDのみをもつとき」は受け取ったtrackerの位置情報が立ち入り禁止区域に設定したmapと一致し、かつそのtrackerのtrackerIDがオブジェクトのもつtrackerIDと一致したときに`tracker.alert.keepOut`を`true`にする。条件に一致しなかった場合は`tracker.alert.keepOut`を`false`にする。
+
 
 2-3.「metaとmapとtrackerIDをもつとき」は受け取ったtrackerの位置情報が立ち入り禁止区域に設定したmetaとmap両方と一致し、かつそのtrackerのtrackerIDがオブジェクトのもつtrackerIDと一致したときに`tracker.alert.keepOut`を`true`にする。条件に一致しなかった場合は`tracker.alert.keepOut`を`false`にする。
 
