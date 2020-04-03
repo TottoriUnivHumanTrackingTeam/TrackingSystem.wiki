@@ -59,8 +59,8 @@ const scheduleResult = await Schedule.check(tracker);
 
 立入禁止区域に Tracker が侵入した場合に反応するアラートクラスです。
 
-以下のように`KeepOutMapList.json`に、立ち入り禁止設定したい区域がmetaのときはMetaNameと立ち入り禁止にするユーザのTrackerID,
-mapのときはMapNameとユーザのTrackerID、Metaの中のMapを立ち入り禁止区域に設定したいときはMetaName,MapName,TrackerIDを記述して設定します。
+以下のように`KeepOutMapList.json`に、立ち入り禁止設定したい区域がmetaのときは`MetaName`と立ち入り禁止にするユーザの`TrackerID`,
+mapのときは`MapName`とユーザの`TrackerID`、Metaの中のMapを立ち入り禁止区域に設定したいときは`MetaName`,`MapName`,`TrackerID`を記述して設定します。
 
 ```KeepOutMapList.json
 {
@@ -85,16 +85,15 @@ mapのときはMapNameとユーザのTrackerID、Metaの中のMapを立ち入り
 処理の流れは以下のとおりです。
 
 
-1.`KeepOutMapList.json`の`map`配列のもつオブジェクトをfor文で1つずつ見ていく。オブジェクトが「metaとtrackerIDのみをもつとき」、「mapとtrackerIDのみをもつとき」、「metaとmapとtrackerIDをもつとき」の3つで場合分けをする。
+1.`KeepOutMapList.json`の`map`配列のもつオブジェクトをfor文で1つずつ見ていきます。オブジェクトが「metaとtrackerIDのみをもつとき」、「mapとtrackerIDのみをもつとき」、「metaとmapとtrackerIDをもつとき」の3つで場合分けをします。
 
 
-2-1.「metaとtrackerIDのみをもつとき」は受け取ったtrackerの位置情報が立ち入り禁止区域に設定したmetaと一致し、かつそのtrackerのtrackerIDがオブジェクトのもつtrackerIDと一致したときに`tracker.alert.keepOut`を`true`にする。条件に一致しなかった場合は`tracker.alert.keepOut`を`false`にする。
+2-1.「metaとtrackerIDのみをもつとき」は`check`で受け取った`tracker`の位置情報が立ち入り禁止区域に設定したmetaと一致し、かつその`tracker`の`trackerID`がオブジェクトのもつ`trackerID`と一致したときに`tracker.alert.keepOut`を`true`にします。条件に一致しなかった場合は`false`にします。
+
+2-2.「mapとtrackerIDのみをもつとき」は`check`で受け取った`tracker`の位置情報が立ち入り禁止区域に設定したmapと一致し、かつその`tracker`の`trackerID`がオブジェクトのもつ`trackerID`と一致したときに`tracker.alert.keepOut`を`true`にします。条件に一致しなかった場合は`false`にします。
 
 
-2-2.「mapとtrackerIDのみをもつとき」は受け取ったtrackerの位置情報が立ち入り禁止区域に設定したmapと一致し、かつそのtrackerのtrackerIDがオブジェクトのもつtrackerIDと一致したときに`tracker.alert.keepOut`を`true`にする。条件に一致しなかった場合は`tracker.alert.keepOut`を`false`にする。
-
-
-2-3.「metaとmapとtrackerIDをもつとき」は受け取ったtrackerの位置情報が立ち入り禁止区域に設定したmetaとmap両方と一致し、かつそのtrackerのtrackerIDがオブジェクトのもつtrackerIDと一致したときに`tracker.alert.keepOut`を`true`にする。条件に一致しなかった場合は`tracker.alert.keepOut`を`false`にする。
+2-3.「metaとmapとtrackerIDをもつとき」は`check`で受け取った`tracker`の位置情報が立ち入り禁止区域に設定したmetaとmap両方と一致し、かつその`tracker`の`trackerID`がオブジェクトのもつ`trackerID`と一致したときに`tracker.alert.keepOut`を`true`にします。条件に一致しなかった場合は`false`にします。
 
 # Lost.js
 
@@ -103,4 +102,10 @@ Tracker を見失った(一定時間以上位置情報が更新されなかっ�
 # Schedule.js
 
 Tracker が予定されている行動を取らなかった場合に反応するアラートクラスです。  
-_ここ佃くんが書いて_
+
+処理の流れは以下のとおりです。
+
+1.システムに登録されている`schedules`をfor文で1つずつ見ていきます。`check`で受け取った`tracker`の`trackerID`が`schedule`の`trackerList`に含まれているとき、2に進みます。もし含まれていない場合は次の`schedule`にいきます。
+
+2.現在時刻と`schedule`の`openingTime`と`closingTime`を比較します。現在時刻が`schedule`の時間内であり、かつ`tracker`の位置情報が`tracker.room`と一致していないとき、`tracker.alert.schedule`を`true`にします。条件に一致しなかった場合は`false`にします。
+
