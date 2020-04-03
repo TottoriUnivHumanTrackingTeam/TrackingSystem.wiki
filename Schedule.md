@@ -35,7 +35,7 @@ Schedule の生成や削除、DB への Map の登録や更新、DB の検索な
 引数として `scheduleID` を受け取り、該当する schedule を DB から削除します。  
 戻り値として DB へのクエリ実行結果を返します。 
 
-## getschedule
+## getSchedule
 
 引数として `scheduleID` を受け取り該当する schedule を DB で検索し、戻り値として該当する schedule のデータを返します。  
 
